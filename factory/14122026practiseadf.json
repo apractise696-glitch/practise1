@@ -1,0 +1,16 @@
+{
+	"name": "14122026practiseadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "327630b8-e370-4fc9-bd64-582e6ac9932f",
+		"tenantId": "d98f9b0f-0d48-4e0e-ae9c-d21ef8595831"
+	}
+}
