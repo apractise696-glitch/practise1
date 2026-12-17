@@ -1,0 +1,30 @@
+{
+	"name": "Ls_API",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "17122026API",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"p_filename": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "HttpServerLocation",
+				"relativeUrl": {
+					"value": "https://raw.githubusercontent.com/anshlambagit/ADFInterview/refs/heads/main/RawData/@{dataset().p_filename}",
+					"type": "Expression"
+				}
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}
