@@ -90,7 +90,14 @@
 		"parameters": {
 			"loopvalue": {
 				"type": "array",
-				"defaultValue": "[{\"name\":\"AdventureWorks_Products.csv},{\"name\":AdventureWorks_Returns.csv}]"
+				"defaultValue": [
+					{
+						"name": "AdventureWorks_Products.csv"
+					},
+					{
+						"name": "AdventureWorks_Returns.csv"
+					}
+				]
 			}
 		},
 		"annotations": []
