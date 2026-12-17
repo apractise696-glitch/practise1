@@ -155,7 +155,10 @@
 						"additionalColumns": [
 							{
 								"name": "cdc",
-								"value": "$$FILEPATH"
+								"value": {
+									"value": "@activity('max_cdc').output.resultsets[0].rows[0].cdc",
+									"type": "Expression"
+								}
 							}
 						],
 						"storeSettings": {
