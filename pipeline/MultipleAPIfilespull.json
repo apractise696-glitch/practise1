@@ -55,7 +55,10 @@
 				"outputs": [
 					{
 						"referenceName": "ds_parameterized",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"p_folder": "sample"
+						}
 					}
 				]
 			}
